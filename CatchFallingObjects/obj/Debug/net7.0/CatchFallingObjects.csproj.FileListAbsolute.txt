@@ -1,0 +1,14 @@
+C:\Users\esrak\source\repos\CatchFallingObjects\bin\Debug\net7.0\CatchFallingObjects.exe
+C:\Users\esrak\source\repos\CatchFallingObjects\bin\Debug\net7.0\CatchFallingObjects.deps.json
+C:\Users\esrak\source\repos\CatchFallingObjects\bin\Debug\net7.0\CatchFallingObjects.runtimeconfig.json
+C:\Users\esrak\source\repos\CatchFallingObjects\bin\Debug\net7.0\CatchFallingObjects.dll
+C:\Users\esrak\source\repos\CatchFallingObjects\bin\Debug\net7.0\CatchFallingObjects.pdb
+C:\Users\esrak\source\repos\CatchFallingObjects\obj\Debug\net7.0\CatchFallingObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\esrak\source\repos\CatchFallingObjects\obj\Debug\net7.0\CatchFallingObjects.AssemblyInfoInputs.cache
+C:\Users\esrak\source\repos\CatchFallingObjects\obj\Debug\net7.0\CatchFallingObjects.AssemblyInfo.cs
+C:\Users\esrak\source\repos\CatchFallingObjects\obj\Debug\net7.0\CatchFallingObjects.csproj.CoreCompileInputs.cache
+C:\Users\esrak\source\repos\CatchFallingObjects\obj\Debug\net7.0\CatchFallingObjects.dll
+C:\Users\esrak\source\repos\CatchFallingObjects\obj\Debug\net7.0\refint\CatchFallingObjects.dll
+C:\Users\esrak\source\repos\CatchFallingObjects\obj\Debug\net7.0\CatchFallingObjects.pdb
+C:\Users\esrak\source\repos\CatchFallingObjects\obj\Debug\net7.0\CatchFallingObjects.genruntimeconfig.cache
+C:\Users\esrak\source\repos\CatchFallingObjects\obj\Debug\net7.0\ref\CatchFallingObjects.dll
